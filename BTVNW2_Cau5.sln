@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BTVNW2_Cau5", "BTVNW2_Cau5\BTVNW2_Cau5.csproj", "{2B8E6E6D-98B1-45EB-8AAD-4B70A0EFD93F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2B8E6E6D-98B1-45EB-8AAD-4B70A0EFD93F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B8E6E6D-98B1-45EB-8AAD-4B70A0EFD93F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B8E6E6D-98B1-45EB-8AAD-4B70A0EFD93F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B8E6E6D-98B1-45EB-8AAD-4B70A0EFD93F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E9C1AD7F-131A-4ED6-85CB-A9D0E9CE8935}
+	EndGlobalSection
+EndGlobal
